@@ -7,6 +7,9 @@
      This is where emails scanned by mailScan.py will be displayed with the option for users to edit the application accordingly.
      Ex. "We think this email is indicative of a {Status}: {email_text}. Would you like to change this application?"
 
+# 3. Import applications from csv.
+     Allow for importing of excel files that users may already use to track applications. 
+
 
 
 
